@@ -2,7 +2,7 @@
 A machine learning web app that predicts Melbourne housing prices for 3 suburbs using Random Forest regression, built with real sales data.
 
 ## Live Demo
-
+https://melbourne-housing-price-predictor.streamlit.app/
 
 ## About
 This project predicts property prices for three Melbourne suburbs:
