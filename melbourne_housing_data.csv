@@ -1,0 +1,235 @@
+ID,Suburb,Address,Property_Type,Bedrooms,Bathrooms,Car_Spaces,Land_Size_sqm,Sold_Price_AUD,Sold_Date
+1,Clayton,"4A Florence Avenue, Clayton",House,3.0,2.0,2.0,,870000.0,2026-01-06
+2,Clayton,"257 Clayton Road, Clayton",House,3.0,1.0,2.0,1047.0,2380000.0,2025-12-23
+3,Clayton,"2/13 Jaguar Drive, Clayton",Unit,3.0,1.0,1.0,,804000.0,2025-12-23
+4,Clayton,"M-City 316/864 Blackburn Road, Clayton",Apartment,2.0,2.0,1.0,,580000.0,2025-12-17
+5,Clayton,"13 Robinson Street, Clayton",House,4.0,2.0,2.0,640.0,1541000.0,2025-12-13
+6,Clayton,"G21/6 Clarkson Court, Clayton",Apartment,1.0,1.0,1.0,,320000.0,2025-12-11
+7,Clayton,"MCity 1118/864 Blackburn Road, Clayton",Apartment,2.0,2.0,1.0,78.0,570000.0,2025-12-09
+8,Clayton,"23 View Street, Clayton",House,6.0,2.0,2.0,648.0,1201000.0,2025-12-06
+9,Clayton,"1/3 Koonawarra Street, Clayton",House,5.0,4.0,2.0,,1100000.0,2025-12-06
+10,Clayton,"3/28 Francis Street, Clayton",Unit,3.0,1.0,2.0,,894000.0,2025-12-06
+11,Clayton,"10/1452-1454 North Road, Clayton",Unit,2.0,1.0,1.0,,645000.0,2025-12-06
+12,Clayton,"MCity 1007/2 Connam Avenue, Clayton",Apartment,2.0,2.0,1.0,80.0,570000.0,2025-12-06
+13,Clayton,"6/1796-1800 Dandenong Road, Clayton",Unit,2.0,2.0,2.0,,515000.0,2025-12-03
+14,Clayton,"G5/124 Clayton Road, Clayton",Apartment,1.0,1.0,1.0,,360000.0,2025-12-03
+15,Clayton,"1/63 Carinish Road, Clayton",Unit,2.0,1.0,1.0,243.0,630000.0,2025-12-02
+16,Clayton,"124 Moriah Street, Clayton",House,3.0,1.0,2.0,,1070000.0,2025-11-29
+17,Clayton,"1/23 Glenbrook Avenue, Clayton",Unit,3.0,1.0,2.0,344.0,920000.0,2025-11-29
+18,Clayton,"4/34-36 Ormond Road, Clayton",House,3.0,2.0,2.0,263.0,917000.0,2025-11-29
+19,Clayton,"1/8 Fortuna Street, Clayton",House,4.0,2.0,2.0,,890000.0,2025-11-29
+20,Clayton,"2/58 Kanooka Grove, Clayton",House,3.0,2.0,1.0,,790000.0,2025-11-29
+21,Clayton,"3/25 Evelyn Street, Clayton",House,4.0,2.0,2.0,,1110000.0,2025-11-28
+22,Clayton,"9 Gentle Street, Clayton",House,3.0,3.0,2.0,,900000.0,2025-11-27
+23,Clayton,"1A Morton Street, Clayton",House,3.0,2.0,2.0,,820000.0,2025-11-27
+24,Clayton,"2/43 Alice Street, Clayton",Unit,3.0,2.0,4.0,450.0,930000.0,2025-11-25
+25,Clayton,"3/28 Banksia Street, Clayton",Unit,2.0,1.0,1.0,122.0,580000.0,2025-11-25
+26,Clayton,"17/11 Renver Road, Clayton",Apartment,1.0,1.0,1.0,,421000.0,2025-11-25
+27,Clayton,"2/5 Faulkiner Street, Clayton",House,4.0,3.0,2.0,,1280000.0,2025-11-22
+28,Clayton,"102/27-29 Koonawarra Street, Clayton",Apartment,1.0,1.0,1.0,,390000.0,2025-11-22
+29,Clayton,"5/1303 Centre Road, Clayton",House,3.0,2.0,2.0,,855000.0,2025-11-18
+30,Clayton,"2/84 Wellington Road, Clayton",House,4.0,2.0,2.0,151.0,750500.0,2025-11-16
+31,Clayton,"3 Beddoe Avenue, Clayton",House,7.0,3.0,2.0,760.0,1990000.0,2025-11-15
+32,Clayton,"4/60 Prince Charles Street, Clayton",House,4.0,4.0,2.0,,1367000.0,2025-11-15
+33,Clayton,"11 Harlington Street, Clayton",House,3.0,1.0,2.0,619.0,1016000.0,2025-11-15
+34,Clayton,"3/50 Madeleine Road, Clayton",House,3.0,2.0,2.0,,975000.0,2025-11-15
+35,Clayton,"1/4 Koonawarra Street, Clayton",Unit,3.0,1.0,2.0,359.0,951500.0,2025-11-15
+36,Clayton,"13/27 Myriong Street, Clayton",Unit,2.0,1.0,1.0,196.0,770000.0,2025-11-13
+37,Clayton,"2/3 Stockdale Avenue, Clayton",Unit,2.0,1.0,1.0,131.0,536000.0,2025-11-10
+38,Clayton,"2401/864 Blackburn Road, Clayton",Apartment,2.0,,1.0,90.0,480000.0,2025-11-10
+39,Clayton,"23 Alice Street, Clayton",House,3.0,1.0,2.0,706.0,1283000.0,2025-11-08
+40,Clayton,"9B Hourigan Avenue, Clayton",House,4.0,2.0,2.0,,1120000.0,2025-11-08
+41,Clayton,"3/7 Renver Road, Clayton",House,4.0,2.0,2.0,,800088.0,2025-11-07
+42,Clayton,"71-73 Beddoe Avenue, Clayton",House,6.0,2.0,2.0,,4400000.0,2025-11-06
+43,Clayton,"14 Glenbrook Avenue, Clayton",House,3.0,2.0,2.0,697.0,1410000.0,2025-11-01
+44,Clayton,"1/59 Manton Road, Clayton",House,3.0,2.0,2.0,,1051000.0,2025-11-01
+45,Clayton,"3/6 McGregor Street, Clayton",House,4.0,3.0,2.0,,940000.0,2025-10-29
+46,Clayton,"12 Scotsburn Avenue, Clayton",House,4.0,2.0,2.0,644.0,1234000.0,2025-10-27
+47,Clayton,"2/25 Evelyn Street, Clayton",House,4.0,3.0,2.0,,1238000.0,2025-10-25
+48,Clayton,"2/1 Auguste Avenue, Clayton",House,4.0,3.0,2.0,,1040500.0,2025-10-25
+49,Clayton,"7 Shady Mews, Clayton",House,2.0,1.0,2.0,,686500.0,2025-10-25
+50,Clayton,"4/1768 Dandenong Road, Clayton",Unit,3.0,1.0,1.0,,555000.0,2025-10-25
+51,Clayton,"904/2 Connam Avenue, Clayton",Apartment,2.0,2.0,1.0,,525000.0,2025-10-23
+52,Clayton,"44 Edinburgh Street, Clayton",House,3.0,1.0,2.0,922.0,1330000.0,2025-10-18
+53,Clayton,"77 Carinish Road, Clayton",House,3.0,2.0,2.0,697.0,1240000.0,2025-10-18
+54,Clayton,"4/27 Robinson Street, Clayton",House,4.0,2.0,2.0,,930000.0,2025-10-18
+55,Clayton,"92 View Street, Clayton",House,3.0,1.0,2.0,741.0,1220000.0,2025-09-20
+56,Clayton,"4B Thompson Street, Clayton",House,3.0,2.0,2.0,232.0,988000.0,2025-09-20
+57,Clayton,"2 Manatunga Street, Clayton",House,4.0,2.0,1.0,726.0,1550000.0,2025-09-17
+58,Clayton,"2 Myriong Street, Clayton",House,5.0,3.0,2.0,402.0,1075000.0,2025-09-17
+59,Clayton,"21 Kionga Street, Clayton",House,3.0,1.0,2.0,715.0,1225000.0,2025-09-13
+60,Clayton,"3/22 Panorama Street, Clayton",House,3.0,2.0,2.0,205.0,896000.0,2025-09-13
+61,Clayton,"6 Penn Street, Clayton",House,3.0,2.0,1.0,,888888.0,2025-09-13
+62,Clayton,"18 Brushbox Court, Clayton",Unit,2.0,1.0,2.0,,645000.0,2025-09-13
+63,Clayton,"14 Faulkiner Street, Clayton",House,4.0,,2.0,898.0,2020000.0,2025-09-06
+64,Clayton,"23 Murdo Road, Clayton",House,4.0,2.0,2.0,715.0,1581000.0,2025-09-06
+65,Clayton,"2/32 Alice Street, Clayton",House,4.0,3.0,2.0,348.0,1165000.0,2025-08-30
+66,Clayton,"24 Margaret Street, Clayton",House,5.0,,3.0,697.0,1150000.0,2025-08-29
+67,Clayton,"14/24 Burton Avenue, Clayton",Apartment,2.0,1.0,1.0,61.0,460000.0,2025-08-27
+68,Clayton,"4/23 Francis Street, Clayton",Unit,3.0,1.0,1.0,174.0,670000.0,2025-08-26
+69,Clayton,"27 Marshall Avenue, Clayton",House,3.0,1.0,1.0,769.0,2170000.0,2025-08-23
+70,Clayton,"13 Eva Street, Clayton",House,4.0,2.0,2.0,720.0,1450000.0,2025-08-23
+71,Clayton,"1/80 Fulton Street, Clayton",House,3.0,2.0,2.0,303.0,950000.0,2025-08-23
+72,Clayton,"2/27 Robinson Street, Clayton",House,2.0,1.0,1.0,,780000.0,2025-08-23
+73,Clayton,"3/1802 Dandenong Road, Clayton",Unit,3.0,1.0,1.0,,489500.0,2025-08-21
+74,Clayton,"12 Dooga Street, Clayton",House,3.0,2.0,2.0,,990000.0,2025-08-16
+75,Clayton,"3/8-10 Evelyn Street, Clayton",House,3.0,2.0,2.0,,890000.0,2025-08-16
+76,Clayton,"M-City 909/868 Blackburn Road, Clayton",Apartment,2.0,2.0,1.0,78.0,578000.0,2025-08-15
+77,Clayton,"5 Prince Street, Clayton",House,7.0,2.0,2.0,726.0,1520000.0,2025-08-13
+78,Clayton,"1/67 Jaguar Drive, Clayton",Unit,3.0,2.0,1.0,330.0,1065000.0,2025-08-09
+79,Glen Waverley,"11 Aitchison Court, Glen Waverley",House,6.0,3.0,2.0,,2480000.0,2025-12-24
+80,Glen Waverley,"22/60 Avendon Boulevard, Glen Waverley",Apartment,3.0,2.0,2.0,,830000.0,2025-12-23
+81,Glen Waverley,"15 Brazilia Drive, Glen Waverley",House,5.0,2.0,5.0,685.0,4650000.0,2025-12-22
+82,Glen Waverley,"2/9 Hammence Street, Glen Waverley",Unit,3.0,2.0,2.0,414.0,1443000.0,2025-12-22
+83,Glen Waverley,"27 Hunter Street, Glen Waverley",House,3.0,1.0,1.0,733.0,1825000.0,2025-12-20
+84,Glen Waverley,"9 Rythdale Court, Glen Waverley",House,4.0,2.0,2.0,719.0,1603000.0,2025-12-20
+85,Glen Waverley,"21/2-4 Blair Road, Glen Waverley",Apartment,2.0,1.0,2.0,,580000.0,2025-12-19
+86,Glen Waverley,"2/19 View Road, Glen Waverley",Unit,3.0,2.0,2.0,312.0,1235000.0,2025-12-15
+87,Glen Waverley,"18 Crocus Crescent, Glen Waverley",House,3.0,2.0,2.0,668.0,1570000.0,2025-12-15
+88,Glen Waverley,"1/76 Capital Avenue, Glen Waverley",House,4.0,4.0,2.0,,1800000.0,2025-12-14
+89,Glen Waverley,"2/7 Fairhills Parade, Glen Waverley",Unit,3.0,2.0,2.0,270.0,1325000.0,2025-12-13
+90,Glen Waverley,"21 The Rise, Glen Waverley",House,4.0,2.0,2.0,,1260000.0,2025-12-13
+91,Glen Waverley,"40 King Arthur Drive, Glen Waverley",House,4.0,2.0,2.0,651.0,1502000.0,2025-12-13
+92,Glen Waverley,"6/47 Nottingham Street, Glen Waverley",House,3.0,2.0,2.0,111.0,995000.0,2025-12-13
+93,Glen Waverley,"23A Tamarisk Avenue, Glen Waverley",House,4.0,3.0,2.0,,1880500.0,2025-12-11
+94,Glen Waverley,"702/39 Kingsway, Glen Waverley",Apartment,1.0,1.0,1.0,,380000.0,2025-12-11
+95,Glen Waverley,"16 Epworth Court, Glen Waverley",House,5.0,2.0,2.0,933.0,2770000.0,2025-12-08
+96,Glen Waverley,"15 Gyton Avenue, Glen Waverley",House,4.0,2.0,1.0,911.0,2020000.0,2025-12-08
+97,Glen Waverley,"1002/52-54 Osullivan Road, Glen Waverley",Apartment,1.0,1.0,1.0,,485888.0,2025-12-08
+98,Glen Waverley,"76 Callaghan Avenue, Glen Waverley",House,4.0,3.0,1.0,311.0,1530000.0,2025-12-06
+99,Glen Waverley,"6 Landridge Street, Glen Waverley",House,4.0,1.0,2.0,737.0,2291500.0,2025-12-06
+100,Glen Waverley,"9 Annandale Crescent, Glen Waverley",House,2.0,2.0,2.0,739.0,2397000.0,2025-12-06
+101,Glen Waverley,"18 Orchard Street, Glen Waverley",House,5.0,5.0,2.0,731.0,2780000.0,2025-12-05
+102,Glen Waverley,"8 Herald Court, Glen Waverley",House,3.0,2.0,2.0,681.0,1485000.0,2025-12-05
+103,Glen Waverley,"32A Ranfurlie Drive, Glen Waverley",House,4.0,3.0,3.0,,2120000.0,2025-12-03
+104,Glen Waverley,"20 Greenways Road, Glen Waverley",House,3.0,1.0,1.0,726.0,1800000.0,2025-12-01
+105,Glen Waverley,"2/18 Peveril Street, Glen Waverley",Unit,2.0,1.0,1.0,,878000.0,2025-12-01
+106,Glen Waverley,"7 Aston Heath, Glen Waverley",House,4.0,2.0,2.0,695.0,1800000.0,2025-12-01
+107,Glen Waverley,"311/23 Osullivan Road, Glen Waverley",Apartment,2.0,2.0,1.0,,725000.0,2025-12-01
+108,Glen Waverley,"2/2 Hampstead Crescent, Glen Waverley",Unit,3.0,2.0,2.0,289.0,1225000.0,2025-11-29
+109,Glen Waverley,"24 The Quadrangle, Glen Waverley",House,4.0,2.0,2.0,213.0,941000.0,2025-11-29
+110,Glen Waverley,"212/286-290 Blackburn Road, Glen Waverley",Apartment,1.0,1.0,1.0,,390000.0,2025-11-28
+111,Glen Waverley,"13 Solway Drive, Glen Waverley",House,4.0,2.0,2.0,654.0,1655000.0,2025-11-28
+112,Glen Waverley,"11 Brentwood Drive, Glen Waverley",House,3.0,1.0,2.0,699.0,1468000.0,2025-11-26
+113,Glen Waverley,"23 Edith Street, Glen Waverley",House,3.0,1.0,2.0,821.0,2330000.0,2025-11-24
+114,Glen Waverley,"2/23 Petter Street, Glen Waverley",House,3.0,2.0,1.0,,1280000.0,2025-11-24
+115,Glen Waverley,"24 Booran Avenue, Glen Waverley",House,5.0,2.0,4.0,657.0,1610000.0,2025-11-24
+116,Glen Waverley,"301b Gallaghers Road, Glen Waverley",House,4.0,3.0,1.0,,1811000.0,2025-11-22
+117,Glen Waverley,"4/1 Mckelvie Court, Glen Waverley",House,3.0,2.0,2.0,,810000.0,2025-11-22
+118,Glen Waverley,"42 Joyce Avenue, Glen Waverley",House,5.0,5.0,2.0,676.0,2910000.0,2025-11-21
+119,Glen Waverley,"10 Stirling Crescent, Glen Waverley",House,3.0,2.0,2.0,1316.0,3110000.0,2025-11-21
+120,Glen Waverley,"4 Kennedy Street, Glen Waverley",House,3.0,1.0,3.0,,1850000.0,2025-11-19
+121,Glen Waverley,"33 Kwinana Street, Glen Waverley",House,6.0,4.0,4.0,861.0,2950000.0,2025-11-19
+122,Glen Waverley,"31 Guinevere Parade, Glen Waverley",House,4.0,3.0,3.0,,1435000.0,2025-11-17
+123,Glen Waverley,"2 Landen Avenue, Glen Waverley",House,4.0,2.0,2.0,639.0,1483000.0,2025-11-17
+124,Glen Waverley,"29A Monterey Avenue, Glen Waverley",House,4.0,2.0,2.0,,1360000.0,2025-11-17
+125,Glen Waverley,"9 Marriott Parade, Glen Waverley",House,4.0,2.0,1.0,864.0,2810000.0,2025-11-17
+126,Glen Waverley,"2/15 Rolls Court, Glen Waverley",Unit,3.0,2.0,2.0,,1275000.0,2025-11-15
+127,Glen Waverley,"25 Camelot Drive, Glen Waverley",House,4.0,2.0,2.0,651.0,1566000.0,2025-10-31
+128,Glen Waverley,"2/3 Compton Street, Glen Waverley",Unit,2.0,1.0,1.0,,950000.0,2025-10-30
+129,Glen Waverley,"16 Monterey Avenue, Glen Waverley",House,5.0,5.0,2.0,741.0,3650000.0,2025-10-30
+130,Glen Waverley,"2/529 Springvale Road, Glen Waverley",Unit,3.0,1.0,1.0,,872000.0,2025-10-30
+131,Glen Waverley,"14 Ingleside Crescent, Glen Waverley",House,3.0,2.0,,650.0,1657000.0,2025-10-27
+132,Glen Waverley,"29 Caithness Crescent, Glen Waverley",House,4.0,5.0,2.0,1059.0,2530000.0,2025-10-26
+133,Glen Waverley,"2/102 Bogong Avenue, Glen Waverley",House,4.0,4.0,2.0,,1765000.0,2025-10-25
+134,Glen Waverley,"40 Knights Drive, Glen Waverley",House,4.0,3.0,4.0,655.0,1675000.0,2025-10-25
+135,Glen Waverley,"1/8 Beacon Street, Glen Waverley",House,4.0,3.0,2.0,311.0,1780000.0,2025-10-25
+136,Glen Waverley,"17 Edith Street, Glen Waverley",House,4.0,3.0,2.0,330.0,1785000.0,2025-10-25
+137,Glen Waverley,"52 Nottingham  Street, Glen Waverley",House,6.0,3.0,2.0,727.0,2805000.0,2025-10-25
+138,Glen Waverley,"4 Mundara Court, Glen Waverley",House,5.0,3.0,2.0,776.0,1771000.0,2025-09-29
+139,Glen Waverley,"1/18 Peveril Street, Glen Waverley",Unit,2.0,1.0,1.0,232.0,868000.0,2025-09-27
+140,Glen Waverley,"4/1 Kirstina Road, Glen Waverley",House,3.0,2.0,1.0,193.0,985000.0,2025-09-22
+141,Glen Waverley,"5 Guinevere Parade, Glen Waverley",House,5.0,3.0,2.0,655.0,1980000.0,2025-09-20
+142,Glen Waverley,"1/4 Bolan Street, Glen Waverley",Unit,3.0,2.0,2.0,443.0,1200000.0,2025-09-20
+143,Glen Waverley,"7 Doubell Close, Glen Waverley",House,5.0,5.0,2.0,786.0,3310000.0,2025-09-20
+144,Glen Waverley,"2/24 Shirley Avenue, Glen Waverley",Unit,2.0,1.0,1.0,,632000.0,2025-09-20
+145,Glen Waverley,"34 Tamarisk Avenue, Glen Waverley",House,5.0,2.0,2.0,662.0,2410000.0,2025-09-20
+146,Glen Waverley,"709 Waverley Road, Glen Waverley",House,3.0,1.0,1.0,692.0,1420000.0,2025-09-20
+147,Glen Waverley,"10 Landen Avenue, Glen Waverley",House,4.0,3.0,2.0,640.0,1682000.0,2025-09-20
+148,Glen Waverley,"7 Champion Crescent, Glen Waverley",House,4.0,2.0,2.0,674.0,1600000.0,2025-09-16
+149,Glen Waverley,"14 Rose Avenue, Glen Waverley",House,3.0,1.0,1.0,715.0,2781000.0,2025-09-13
+150,Glen Waverley,"15 Mckenna Road, Glen Waverley",House,3.0,2.0,1.0,834.0,1753000.0,2025-09-13
+151,Glen Waverley,"6 Crown Street, Glen Waverley",House,4.0,2.0,2.0,728.0,2300000.0,2025-09-13
+152,Glen Waverley,"12 Rhodes Drive, Glen Waverley",House,5.0,3.0,3.0,712.0,1950000.0,2025-09-13
+153,Glen Waverley,"6 Strand Close, Glen Waverley",House,5.0,2.0,2.0,776.0,1698000.0,2025-09-13
+154,Glen Waverley,"31 Kincumber Drive, Glen Waverley",House,4.0,2.0,2.0,652.0,2710000.0,2025-09-13
+155,Glen Waverley,"41 Orchard Street, Glen Waverley",House,5.0,4.0,4.0,649.0,2200000.0,2025-09-13
+156,Glen Waverley,"1209/39 Kingsway, Glen Waverley",Apartment,1.0,2.0,1.0,,580000.0,2025-09-11
+157,Werribee,"14 Potomac Close, Werribee",House,4.0,2.0,4.0,565.0,655000.0,2026-01-12
+158,Werribee,"12 Gossamer Street, Werribee",House,5.0,2.0,5.0,557.0,644000.0,2026-01-09
+159,Werribee,"5 Leila Street, Werribee",House,4.0,2.0,2.0,641.0,948000.0,2026-01-08
+160,Werribee,"2 Derwent Road, Werribee",House,8.0,3.0,5.0,559.0,820000.0,2026-01-08
+161,Werribee,"11 Sonia Court, Werribee",House,4.0,2.0,2.0,530.0,723000.0,2026-01-06
+162,Werribee,"8 Mahatma Road, Werribee",House,4.0,2.0,2.0,350.0,765000.0,2026-01-05
+163,Werribee,"27 Ninn Street, Werribee",House,3.0,2.0,2.0,336.0,650000.0,2026-01-05
+164,Werribee,"46 Alfred Road, Werribee",House,4.0,2.0,2.0,,685000.0,2025-12-23
+165,Werribee,"6 Sloane Street, Werribee",House,4.0,2.0,2.0,,700000.0,2025-12-23
+166,Werribee,"20 Christina Court, Werribee",House,4.0,2.0,2.0,,870000.0,2025-12-22
+167,Werribee,"30 Murrindal Street, Werribee",House,4.0,2.0,2.0,509.0,910000.0,2025-12-22
+168,Werribee,"21 Salisbury Street, Werribee",House,3.0,1.0,,729.0,775000.0,2025-12-19
+169,Werribee,"2/11 Purchas Street, Werribee",Unit,3.0,2.0,1.0,208.0,545000.0,2025-12-19
+170,Werribee,"17 Runcorn Street, Werribee",House,4.0,2.0,2.0,350.0,680000.0,2025-12-19
+171,Werribee,"34 Indura Drive, Werribee",House,3.0,2.0,1.0,336.0,650000.0,2025-12-19
+172,Werribee,"2/6 Harrier Street, Werribee",House,3.0,1.0,1.0,244.0,525000.0,2025-12-19
+173,Werribee,"1 Persimmon Place, Werribee",House,5.0,2.0,3.0,737.0,930000.0,2025-12-18
+174,Werribee,"11 Jacqueline Close, Werribee",House,4.0,2.0,2.0,685.0,800000.0,2025-12-17
+175,Werribee,"7 Gorkha Way, Werribee",House,4.0,2.0,2.0,392.0,778000.0,2025-12-15
+176,Werribee,"14 Hooker Road, Werribee",House,3.0,1.0,2.0,530.0,662000.0,2025-12-15
+177,Werribee,"15/4 Mantello Drive, Werribee",Unit,3.0,2.0,1.0,,460000.0,2025-12-15
+178,Werribee,"6 Beamish Street, Werribee",House,3.0,1.0,2.0,725.0,862000.0,2025-12-13
+179,Werribee,"23 Eaglemont Way, Werribee",House,3.0,2.0,2.0,257.0,672000.0,2025-12-12
+180,Werribee,"33 Gabrielle Close, Werribee",House,4.0,2.0,2.0,672.0,1010000.0,2025-12-10
+181,Werribee,"12 Ribera Court, Werribee",House,4.0,2.0,4.0,1188.0,1150000.0,2025-12-10
+182,Werribee,"2 Slattery Street, Werribee",House,4.0,2.0,4.0,976.0,1092500.0,2025-12-10
+183,Werribee,"12 Malleehen Street, Werribee",House,3.0,1.0,2.0,631.0,605000.0,2025-12-09
+184,Werribee,"4 Grassy Street, Werribee",House,4.0,2.0,3.0,560.0,960000.0,2025-12-08
+185,Werribee,"34 Farm Road, Werribee",House,4.0,2.0,1.0,277.0,650000.0,2025-12-08
+186,Werribee,"24 Kalamundra Drive, Werribee",House,3.0,2.0,1.0,263.0,535000.0,2025-12-08
+187,Werribee,"1/6 Norfolk Court, Werribee",Unit,2.0,1.0,1.0,161.0,460000.0,2025-11-27
+188,Werribee,"77 Tamarind Crescent, Werribee",House,3.0,2.0,1.0,530.0,660000.0,2025-11-26
+189,Werribee,"12 Pendower Way, Werribee",House,2.0,2.0,1.0,117.0,480000.0,2025-11-26
+190,Werribee,"24 Uxbridge Street, Werribee",House,3.0,2.0,1.0,272.0,540000.0,2025-11-26
+191,Werribee,"16 Sloane Street, Werribee",House,4.0,2.0,2.0,400.0,715000.0,2025-11-24
+192,Werribee,"2 Kirby Court, Werribee",House,4.0,3.0,6.0,1200.0,1345000.0,2025-11-24
+193,Werribee,"3 Mansfield Drive, Werribee",House,4.0,2.0,2.0,350.0,700000.0,2025-11-21
+194,Werribee,"42 Nantilla Cres, Werribee",House,4.0,2.0,2.0,1367.0,1080000.0,2025-11-20
+195,Werribee,"18 Allunga Way, Werribee",House,4.0,2.0,2.0,386.0,662000.0,2025-11-20
+196,Werribee,"10 Haniper Grove, Werribee",House,4.0,2.0,2.0,448.0,720000.0,2025-11-20
+197,Werribee,"22 Corbusier Way, Werribee",House,3.0,2.0,2.0,176.0,570000.0,2025-11-20
+198,Werribee,"18 Briardale Drive, Werribee",House,3.0,2.0,2.0,536.0,695500.0,2025-11-20
+199,Werribee,"7 Crosby Walk, Werribee",House,3.0,3.0,2.0,162.0,560000.0,2025-11-10
+200,Werribee,"2/20 Russell Street, Werribee",Unit,3.0,1.0,1.0,153.0,435000.0,2025-11-10
+201,Werribee,"115 Market Road, Werribee",House,2.0,1.0,2.0,535.0,502000.0,2025-11-10
+202,Werribee,"19 Wolsely Close, Werribee",House,4.0,2.0,4.0,701.0,812000.0,2025-11-08
+203,Werribee,"20 Julian Street, Werribee",House,3.0,1.0,2.0,539.0,615000.0,2025-11-08
+204,Werribee,"3 Liberation Circuit, Werribee",House,4.0,2.0,2.0,262.0,720000.0,2025-10-31
+205,Werribee,"1/7 Georgia Crescent, Werribee",Unit,3.0,2.0,1.0,207.0,530000.0,2025-10-31
+206,Werribee,"16 Greenshank Court, Werribee",House,4.0,1.0,2.0,644.0,710000.0,2025-10-31
+207,Werribee,"1/9 Meek Street, Werribee",House,2.0,1.0,1.0,,510000.0,2025-10-31
+208,Werribee,"31  Selbourne Avenue, Werribee",House,5.0,2.0,4.0,713.0,880000.0,2025-10-30
+209,Werribee,"13 Agatha Way, Werribee",House,4.0,3.0,2.0,448.0,792000.0,2025-10-29
+210,Werribee,"9 Showbridge Way, Werribee",House,4.0,2.0,2.0,588.0,750000.0,2025-10-29
+211,Werribee,"4 Jellicoe Street, Werribee",House,3.0,1.0,2.0,621.0,660000.0,2025-10-23
+212,Werribee,"17 Kasem Drive, Werribee",House,4.0,2.0,2.0,513.0,732000.0,2025-10-23
+213,Werribee,"6 Sonder Avenue, Werribee",House,4.0,2.0,2.0,441.0,860000.0,2025-10-23
+214,Werribee,"5/2-6 Kelly Street, Werribee",Unit,2.0,1.0,1.0,,360000.0,2025-10-23
+215,Werribee,"224 Wattle Avenue, Werribee",House,3.0,2.0,2.0,513.0,833000.0,2025-10-22
+216,Werribee,"23 Tracey Street, Werribee",House,3.0,2.0,2.0,500.0,790000.0,2025-10-22
+217,Werribee,"7 Buckland Circuit, Werribee",House,4.0,2.0,2.0,938.0,850000.0,2025-10-21
+218,Werribee,"21 Ryebank Avenue, Werribee",House,4.0,2.0,4.0,448.0,785000.0,2025-10-21
+219,Werribee,"22 Kurrali Crescent, Werribee",House,4.0,2.0,2.0,448.0,690000.0,2025-09-26
+220,Werribee,"46B Wedge Street South, Werribee",House,4.0,3.0,2.0,383.0,890000.0,2025-09-25
+221,Werribee,"4 Aviator Street, Werribee",House,4.0,2.0,2.0,313.0,735000.0,2025-09-25
+222,Werribee,"1 Lydford Court, Werribee",House,3.0,1.0,1.0,589.92,595000.0,2025-09-24
+223,Werribee,"16 Riparian Street, Werribee",House,4.0,2.0,2.0,402.0,710000.0,2025-09-24
+224,Werribee,"122 Werribee Street North, Werribee",House,3.0,1.0,3.0,670.0,660000.0,2025-09-23
+225,Werribee,"10 Becontree Grove, Werribee",House,4.0,2.0,2.0,294.0,705000.0,2025-09-22
+226,Werribee,"7 Gibbons Street, Werribee",House,2.0,1.0,2.0,565.0,660000.0,2025-09-22
+227,Werribee,"26 Stewart Drive, Werribee",House,4.0,2.0,2.0,527.0,751500.0,2025-09-22
+228,Werribee,"5/14 Manly Street, Werribee",Unit,2.0,1.0,1.0,,240000.0,2025-09-20
+229,Werribee,"25 Diamond Drive, Werribee",House,3.0,2.0,1.0,604.0,690000.0,2025-09-20
+230,Werribee,"4/14 Manly Street, Werribee",Unit,1.0,1.0,1.0,,203500.0,2025-09-20
+231,Werribee,"3 McDonald Street, Werribee",House,3.0,2.0,2.0,508.0,750000.0,2025-09-19
+232,Werribee,"16 Ivy Court, Werribee",House,4.0,2.0,2.0,524.0,905000.0,2025-09-19
+233,Werribee,"9 Midland Grove, Werribee",House,4.0,2.0,2.0,392.0,955000.0,2025-09-19
+234,Werribee,"11 Hansel Drive, Werribee",House,4.0,3.0,2.0,400.0,721000.0,2025-09-17
